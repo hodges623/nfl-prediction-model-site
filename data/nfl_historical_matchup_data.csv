@@ -3240,7 +3240,7 @@ game_id,season,week,team_id,team_abbr,opponent_id,opponent_abbr,is_home,team_sco
 1392400,2026,13,22,GB,26,NO,0,33.0,20.0,True,0
 1392422,2026,14,22,GB,3,BUF,1,37.0,40.0,False,0
 1392427,2026,15,22,GB,5,MIA,1,28.0,7.0,True,0
-1392441,2026,16,22,GB,24,CHI,0,,,False,0
+1392441,2026,16,22,GB,24,CHI,0,10.0,13.0,False,0
 5347,2018,1,23,MIN,30,SF,1,24.0,16.0,True,0
 5362,2018,2,23,MIN,22,GB,0,29.0,29.0,False,0
 5379,2018,3,23,MIN,3,BUF,1,6.0,27.0,False,0
@@ -3544,7 +3544,7 @@ game_id,season,week,team_id,team_abbr,opponent_id,opponent_abbr,is_home,team_sco
 1392397,2026,13,24,CHI,13,JAX,1,27.0,9.0,True,0
 1392412,2026,14,24,CHI,5,MIA,0,29.0,23.0,True,0
 1392426,2026,15,24,CHI,3,BUF,0,28.0,34.0,False,0
-1392441,2026,16,24,CHI,22,GB,1,,,False,0
+1392441,2026,16,24,CHI,22,GB,1,13.0,10.0,True,0
 5357,2018,1,25,DET,4,NYJ,1,17.0,48.0,False,0
 5370,2018,2,25,DET,30,SF,0,27.0,30.0,False,0
 5389,2018,3,25,DET,1,NE,1,26.0,10.0,True,0
