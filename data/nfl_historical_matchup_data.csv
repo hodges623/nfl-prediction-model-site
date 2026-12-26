@@ -1232,7 +1232,7 @@ game_id,season,week,team_id,team_abbr,opponent_id,opponent_abbr,is_home,team_sco
 1392398,2026,13,9,CIN,8,CLE,0,10.0,27.0,False,0
 1392419,2026,14,9,CIN,14,KC,1,30.0,20.0,True,0
 1392433,2026,15,9,CIN,29,CAR,0,20.0,45.0,False,0
-1392445,2026,16,9,CIN,12,IND,0,,,False,0
+1392445,2026,16,9,CIN,12,IND,0,20.0,16.0,True,0
 5348,2018,1,10,HOU,1,NE,0,20.0,27.0,False,0
 5363,2018,2,10,HOU,11,TEN,0,17.0,20.0,False,0
 5385,2018,3,10,HOU,20,NYG,1,22.0,27.0,False,0
@@ -1693,7 +1693,7 @@ game_id,season,week,team_id,team_abbr,opponent_id,opponent_abbr,is_home,team_sco
 1392386,2026,12,12,IND,20,NYG,1,30.0,34.0,False,0
 1392414,2026,14,12,IND,18,PHI,0,27.0,0.0,True,0
 1392428,2026,15,12,IND,11,TEN,0,14.0,20.0,False,0
-1392445,2026,16,12,IND,9,CIN,1,,,False,0
+1392445,2026,16,12,IND,9,CIN,1,16.0,20.0,False,0
 5350,2018,1,13,JAX,20,NYG,0,20.0,15.0,True,0
 5372,2018,2,13,JAX,1,NE,1,31.0,20.0,True,0
 5383,2018,3,13,JAX,11,TEN,1,6.0,9.0,False,0
