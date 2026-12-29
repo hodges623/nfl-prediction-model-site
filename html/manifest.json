@@ -203,6 +203,12 @@
       "week": 16,
       "postseason_ind": 0,
       "file": "nfl_predict_outcome2026w16p0.csv"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "postseason_ind": 0,
+      "file": "nfl_predict_outcome2026w17p0.csv"
     }
   ]
 }
